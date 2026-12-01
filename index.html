@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English VClass • Aula • Hotel, Resort & Catering Job Interview</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --primary: #1a56db;
+    --primary-dark: #1e429f;
+    --accent: #0e9f6e;
+    --accent-light: #def7ec;
+    --warn: #d97706;
+    --warn-light: #fef3c7;
+    --danger: #e02424;
+    --danger-light: #fde8e8;
+    --text: #111827;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding-bottom: 60px;
+  }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #fff;
+    padding: 28px 20px 24px;
+    border-bottom: 4px solid #38bdf8;
+  }
+  .container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  .brand-top {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #93c5fd;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+  header h1 {
+    font-size: 1.9rem;
+    margin-bottom: 6px;
+  }
+  .subtitle {
+    color: #cbd5e1;
+    font-size: 0.98rem;
+    margin-bottom: 16px;
+  }
+  .progress-wrap {
+    background: rgba(255,255,255,0.15);
+    border-radius: 999px;
+    height: 10px;
+    width: 100%;
+    max-width: 420px;
+    overflow: hidden;
+    margin-bottom: 6px;
+  }
+  .progress-bar {
+    background: #34d399;
+    height: 100%;
+    width: 0%;
+    transition: width 0.4s ease;
+  }
+  .progress-label {
+    font-size: 0.85rem;
+    color: #e2e8f0;
+  }
+  nav.toc {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  }
+  nav.toc .container {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 12px 16px;
+    scrollbar-width: thin;
+  }
+  nav.toc a {
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+    background: #f3f4f6;
+    transition: all 0.2s;
+  }
+  nav.toc a:hover {
+    background: var(--primary);
+    color: #fff;
+  }
+  .badge-level {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-top: 22px;
+  }
+  section.card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 20px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+  }
+  section.card h2 {
+    font-size: 1.35rem;
+    color: #0f172a;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f1f5f9;
+  }
+  ul.obj-list {
+    padding-left: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 8px 20px;
+  }
+  ul.obj-list li {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  .concept-box {
+    background: #f8fafc;
+    border-left: 4px solid var(--primary);
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+  .concept-tag {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 4px;
+  }
+  .concept-q {
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #1e293b;
+  }
+  .vocab-strip {
+    margin-top: 10px;
+    font-size: 0.88rem;
+    background: #eef2ff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #1e3a8a;
+  }
+  .audio-btns {
+    display: inline-flex;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .btn-tts {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-tts:hover {
+    background: #dbeafe;
+  }
+  table.vocab-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.93rem;
+  }
+  table.vocab-table th, table.vocab-table td {
+    text-align: left;
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.vocab-table th {
+    background: #f1f5f9;
+    color: #334155;
+    font-weight: 700;
+  }
+  .tip-box {
+    background: var(--warn-light);
+    border-left: 4px solid var(--warn);
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-top: 16px;
+    font-size: 0.92rem;
+    color: #78350f;
+  }
+  .story-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  .story-card h3 {
+    font-size: 1.05rem;
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+  }
+  .en-text {
+    font-size: 1rem;
+    color: #0f172a;
+    margin-bottom: 10px;
+  }
+  .pt-text {
+    font-size: 0.92rem;
+    color: var(--muted);
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 10px;
+    margin-top: 8px;
+  }
+  .ex-item {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+    background: #fafafa;
+  }
+  .ex-item h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #1e293b;
+  }
+  select.ex-select, input.ex-input, textarea.ex-input {
+    width: 100%;
+    max-width: 520px;
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    background: #fff;
+  }
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+  }
+  .btn-primary:hover { background: var(--primary-dark); }
+  .btn-secondary {
+    background: #e2e8f0;
+    color: #1e293b;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  .btn-secondary:hover { background: #cbd5e1; }
+  .feedback {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 6px;
+    display: none;
+  }
+  .feedback.ok { display: block; background: var(--accent-light); color: #065f46; }
+  .feedback.err { display: block; background: var(--danger-light); color: #9b1c1c; }
+  .listening-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .transcript-box {
+    display: none;
+    background: #f1f5f9;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    border: 1px solid #cbd5e1;
+  }
+  .listening-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .lq-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 12px;
+    border-radius: 8px;
+  }
+  .quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0f172a;
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .quiz-score {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #34d399;
+  }
+  .quiz-q {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .quiz-options {
+    display: grid;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .quiz-opt {
+    text-align: left;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.93rem;
+    transition: all 0.15s;
+  }
+  .quiz-opt:hover:not(:disabled) {
+    background: #eff6ff;
+    border-color: var(--primary);
+  }
+  .quiz-opt.correct {
+    background: var(--accent-light);
+    border-color: var(--accent);
+    color: #065f46;
+    font-weight: 700;
+  }
+  .quiz-opt.wrong {
+    background: var(--danger-light);
+    border-color: var(--danger);
+    color: #9b1c1c;
+  }
+  .challenge-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .challenge-row input {
+    padding: 7px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    width: 220px;
+  }
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="brand-top">English VClass • Aula • Hospitality &amp; Resort Interview</div>
+    <h1>Aula — Hotel, Resort &amp; Catering Job Interview</h1>
+    <div class="subtitle">Concierge · Front Desk · Guest Relations · Catering &amp; Events · STAR Method · Salary &amp; Relocation</div>
+    <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+    <div class="progress-label"><span id="progressText">0% concluído</span> • English for Hospitality • Módulo Entrevista Costão do Santinho</div>
+  </div>
+</header>
+
+<nav class="toc">
+  <div class="container">
+    <a href="#objetivos">Objetivos</a>
+    <a href="#concepts">1. Concepts</a>
+    <a href="#elevator">2. Elevator Pitch</a>
+    <a href="#concierge">3. Concierge &amp; Front Desk</a>
+    <a href="#catering">4. Catering &amp; Events</a>
+    <a href="#behavioral">5. Behavioral &amp; Difficult Guests</a>
+    <a href="#examples">6. Model Answers</a>
+    <a href="#exercises">7. Exercises</a>
+    <a href="#listening">8. Listening</a>
+    <a href="#quiz">9. Interactive Quiz</a>
+    <a href="#challenge">10. Lesson Challenge</a>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="badge-level">B1–C1 • HOSPITALITY, CATERING &amp; RESORT CONCIERGE INTERVIEW</div>
+
+  <!-- OBJETIVOS -->
+  <section class="card" id="objetivos">
+    <h2>🎯 Objetivos da aula</h2>
+    <p style="margin-bottom: 12px; color: var(--muted);">Esta aula prepara você para entrevistas em inglês na área de <strong>hotelaria, resorts, eventos e catering</strong> (com foco na vaga de <strong>Assistant Concierge</strong>). Ao final, você será capaz de:</p>
+    <ul class="obj-list">
+      <li>Apresentar sua trajetória internacional e bilíngue em 45–60 segundos (<strong>Elevator Pitch</strong>).</li>
+      <li>Dominar vocabulário técnico de <strong>Front Desk, Concierge, VIP Guests e Check-in/Check-out</strong>.</li>
+      <li>Comunicar experiência em <strong>Catering, Banquets, Conferences e Event Support</strong>.</li>
+      <li>Responder perguntas comportamentais usando o método <strong>STAR</strong> (Situation, Task, Action, Result).</li>
+      <li>Lidar com perguntas sobre <strong>hóspedes difíceis, turnos flexíveis, mudança de cidade e pretensão salarial</strong>.</li>
+      <li>Praticar pronúncia (<strong>US &amp; UK</strong>) e compreensão auditiva com uma simulação real de entrevista.</li>
+    </ul>
+  </section>
+
+  <!-- 1. KEY CONCEPTS -->
+  <section class="card" id="concepts">
+    <h2>📘 1. Key Concepts — The Hospitality &amp; Concierge Mindset</h2>
+
+    <div class="concept-box">
+      <div class="concept-tag">✅ Affirmation — Role Definition B1–B2</div>
+      <div class="concept-q">❓ What is the core mission of a Resort Concierge?</div>
+      <p>✅ A Resort Concierge <strong>anticipates guest needs</strong> and creates seamless, memorable experiences. Unlike a standard receptionist who only processes check-ins, a concierge acts as a local ambassador, problem-solver, and coordinator for tours, dining, VIP requests, and resort events.</p>
+      <div class="audio-btns">
+        <button class="btn-tts" onclick="speakText('A Resort Concierge anticipates guest needs and creates seamless, memorable experiences.', 'en-US')">🇺🇸 US</button>
+        <button class="btn-tts" onclick="speakText('A Resort Concierge anticipates guest needs and creates seamless, memorable experiences.', 'en-GB')">🇬🇧 UK</button>
+      </div>
+      <div class="vocab-strip"><strong>📚 Key Vocabulary:</strong> 🔊 anticipate needs → antecipar necessidades · 🔊 seamless experience → experiência sem falhas · 🔊 guest satisfaction → satisfação do hóspede</div>
+    </div>
+
+    <div class="concept-box">
+      <div class="concept-tag">❓ Framework — Answering Behavioral Questions B2</div>
+      <div class="concept-q">❓ How should you structure stories about past experience in an interview?</div>
+      <p>✅ Use the <strong>STAR Method</strong>: <strong>S</strong>ituation (context in London or Brazil), <strong>T</strong>ask (your responsibility), <strong>A</strong>ction (what you did proactively), and <strong>R</strong>esult (the positive outcome for the guest or event).</p>
+      <div class="audio-btns">
+        <button class="btn-tts" onclick="speakText('Use the STAR method: Situation, Task, Action, and Result to highlight your proactive problem-solving.', 'en-US')">🇺🇸 US</button>
+        <button class="btn-tts" onclick="speakText('Use the STAR method: Situation, Task, Action, and Result to highlight your proactive problem-solving.', 'en-GB')">🇬🇧 UK</button>
+      </div>
+      <div class="vocab-strip"><strong>📚 Key Vocabulary:</strong> 🔊 proactive problem-solving → resolução proativa de problemas · 🔊 on the spot → na hora / imediatamente · 🔊 smooth operation → operação tranquila</div>
+    </div>
+
+    <div class="concept-box">
+      <div class="concept-tag">🔄 Transferable Skills — Your Competitive Edge B2–C1</div>
+      <div class="concept-q">❓ How do Translation, Interpreting, and IT Support add value to a Resort?</div>
+      <p>✅ Luxury resorts host international tourists and corporate conventions. Combining <strong>multilingual fluency (English, Portuguese, Spanish)</strong> with <strong>on-site technical troubleshooting</strong> allows you to assist international speakers and executives without delays.</p>
+      <div class="audio-btns">
+        <button class="btn-tts" onclick="speakText('Combining multilingual fluency with on-site technical troubleshooting allows you to assist international executives without delays.', 'en-US')">🇺🇸 US</button>
+        <button class="btn-tts" onclick="speakText('Combining multilingual fluency with on-site technical troubleshooting allows you to assist international executives without delays.', 'en-GB')">🇬🇧 UK</button>
+      </div>
+      <div class="vocab-strip"><strong>📚 Key Vocabulary:</strong> 🔊 multilingual fluency → fluência multilíngue · 🔊 troubleshooting → resolução de problemas técnicos · 🔊 corporate convention → convenção corporativa</div>
+    </div>
+  </section>
+
+  <!-- 2. ELEVATOR PITCH -->
+  <section class="card" id="elevator">
+    <h2>🚀 2. Opening — Pitching Your Profile &amp; Relocation Readiness</h2>
+    <p style="color: var(--muted); margin-bottom: 10px;">Frases de abertura de alto impacto para responder <em>"Tell me about yourself"</em> e <em>"Are you ready to relocate?"</em>.</p>
+    <table class="vocab-table">
+      <thead>
+        <tr>
+          <th>Key Phrase / Expression</th>
+          <th>Strategic Use</th>
+          <th>Interview Example</th>
+          <th>Audio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Bilingual customer-service professional</strong></td>
+          <td>Posiciona sua identidade profissional logo na primeira frase</td>
+          <td>I am a bilingual customer-service professional with over four years of international experience in London.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I am a bilingual customer-service professional with over four years of international experience in London.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I am a bilingual customer-service professional with over four years of international experience in London.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>High-traffic public environments</strong></td>
+          <td>Mostra resistência à pressão e ritmo acelerado</td>
+          <td>I assisted international visitors at busy airports, cultural venues, and conference centres.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I assisted international visitors at busy airports, cultural venues, and conference centres.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I assisted international visitors at busy airports, cultural venues, and conference centres.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Bridge language and cultural gaps</strong></td>
+          <td>Valoriza seus 20+ anos como tradutor e intérprete</td>
+          <td>My background as an interpreter helps me bridge language and cultural gaps effortlessly.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('My background as an interpreter helps me bridge language and cultural gaps effortlessly.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('My background as an interpreter helps me bridge language and cultural gaps effortlessly.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Full schedule flexibility</strong></td>
+          <td>Elimina objeções sobre escala 6x1, noites e feriados</td>
+          <td>I have full schedule flexibility, including evenings, weekends, and holidays.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I have full schedule flexibility, including evenings, weekends, and holidays.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I have full schedule flexibility, including evenings, weekends, and holidays.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Ready to relocate immediately</strong></td>
+          <td>Garante comprometimento para mudança de Curitiba para Florianópolis</td>
+          <td>Having lived abroad in the UK, adapting to a new city is natural for me, and I am ready to relocate.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('Having lived abroad in the UK, adapting to a new city is natural for me, and I am ready to relocate.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('Having lived abroad in the UK, adapting to a new city is natural for me, and I am ready to relocate.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="tip-box">
+      <strong>💡 Dica de Entrevista:</strong> Recrutadores de resorts fora da cidade do candidato sempre verificam se a mudança é viável. Mencionar sua vivência em Londres prova que você já se mudou de país e se adapta com facilidade.
+    </div>
+  </section>
+
+  <!-- 3. CONCIERGE & FRONT DESK -->
+  <section class="card" id="concierge">
+    <h2>🛎️ 3. Concierge, Guest Relations &amp; Front Desk Operations</h2>
+    <p style="color: var(--muted); margin-bottom: 10px;">Termos essenciais da rotina de recepção e concierge de alto padrão.</p>
+    <table class="vocab-table">
+      <thead>
+        <tr>
+          <th>Hospitality Term</th>
+          <th>Meaning &amp; Context</th>
+          <th>Example Sentence</th>
+          <th>Audio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Tailored recommendations</strong></td>
+          <td>Sugestões personalizadas de passeios, restaurantes e lazer</td>
+          <td>I enjoy offering tailored recommendations based on each guest's preferences and interests.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I enjoy offering tailored recommendations based on each guest's preferences and interests.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I enjoy offering tailored recommendations based on each guest's preferences and interests.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>VIP &amp; executive amenities</strong></td>
+          <td>Cortesias e tratamento diferenciado para hóspedes especiais</td>
+          <td>I am experienced in welcoming executive clients and coordinating special VIP requests.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I am experienced in welcoming executive clients and coordinating special VIP requests.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I am experienced in welcoming executive clients and coordinating special VIP requests.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Check-in / Check-out &amp; Cash control</strong></td>
+          <td>Procedimentos de entrada, saída, faturas e fechamento</td>
+          <td>In London, I managed check-in and check-out procedures, bookings, invoices, and cash control.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('In London, I managed check-in and check-out procedures, bookings, invoices, and cash control.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('In London, I managed check-in and check-out procedures, bookings, invoices, and cash control.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Itinerary planning &amp; Transfers</strong></td>
+          <td>Organização de roteiros locais, traslados e reservas externas</td>
+          <td>A concierge ensures that airport transfers, restaurant bookings, and local tours run smoothly.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('A concierge ensures that airport transfers, restaurant bookings, and local tours run smoothly.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('A concierge ensures that airport transfers, restaurant bookings, and local tours run smoothly.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>First-impression etiquette</strong></td>
+          <td>Postura acolhedora, sorriso, escuta ativa e linguagem corporal</td>
+          <td>Warmth, active listening, and professional etiquette define the guest's very first impression.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('Warmth, active listening, and professional etiquette define the guest's very first impression.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('Warmth, active listening, and professional etiquette define the guest's very first impression.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 4. CATERING & EVENTS -->
+  <section class="card" id="catering">
+    <h2>🍽️ 4. Catering, Banquets &amp; Resort Events Support</h2>
+    <p style="color: var(--muted); margin-bottom: 10px;">Resorts como o Costão do Santinho faturam alto com convenções, casamentos e gastronomia (<em>all-inclusive / catering</em>). Veja como conectar sua experiência de eventos ao setor de Alimentos &amp; Bebidas (F&amp;B):</p>
+    <table class="vocab-table">
+      <thead>
+        <tr>
+          <th>Catering &amp; Event Term</th>
+          <th>Meaning &amp; Application</th>
+          <th>Example Sentence</th>
+          <th>Audio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Dietary restrictions &amp; Allergies</strong></td>
+          <td>Restrições alimentares (vegano, sem glúten, kosher, alergias)</td>
+          <td>When booking dining or catering, I always double-check guests' dietary restrictions and food allergies.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('When booking dining or catering, I always double-check guests' dietary restrictions and food allergies.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('When booking dining or catering, I always double-check guests' dietary restrictions and food allergies.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Banquet &amp; Conference logistics</strong></td>
+          <td>Coordenação de salas, coffee breaks, áudio/vídeo e fluxo de público</td>
+          <td>I organised seminars and conferences, coordinating room setup, audiovisual gear, and guest flow.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I organised seminars and conferences, coordinating room setup, audiovisual gear, and guest flow.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I organised seminars and conferences, coordinating room setup, audiovisual gear, and guest flow.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Liaising with F&amp;B teams</strong></td>
+          <td>Comunicação integrada entre Concierge, Cozinha e Salão</td>
+          <td>I liaise closely with Food and Beverage teams to ensure seamless catering during corporate events.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I liaise closely with Food and Beverage teams to ensure seamless catering during corporate events.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I liaise closely with Food and Beverage teams to ensure seamless catering during corporate events.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Hospitality desk &amp; Attendees</strong></td>
+          <td>Balcão de apoio e credenciamento para participantes de eventos</td>
+          <td>I hosted and guided English-speaking attendees at international conferences and cultural venues.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I hosted and guided English-speaking attendees at international conferences and cultural venues.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I hosted and guided English-speaking attendees at international conferences and cultural venues.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Upselling resort experiences</strong></td>
+          <td>Sugerir jantares temáticos, spas ou pacotes especiais com elegância</td>
+          <td>By understanding guest preferences, a concierge naturally promotes special dining and spa experiences.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('By understanding guest preferences, a concierge naturally promotes special dining and spa experiences.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('By understanding guest preferences, a concierge naturally promotes special dining and spa experiences.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="tip-box">
+      <strong>💡 Vocabulário-Chave de Catering:</strong> Use verbos como <strong>coordinate</strong> (coordenar), <strong>liaise</strong> (fazer a ponte entre equipes), <strong>accommodate</strong> (atender pedidos especiais) e <strong>oversee</strong> (supervisionar).
+    </div>
+  </section>
+
+  <!-- 5. HANDLING DIFFICULT GUESTS & SALARY -->
+  <section class="card" id="behavioral">
+    <h2>⚡ 5. Handling Difficult Guests, Complaints &amp; Salary Questions</h2>
+    <p style="color: var(--muted); margin-bottom: 10px;">Expressões diplomáticas (<em>softening language</em>) para resolver reclamações e negociar benefícios.</p>
+    <table class="vocab-table">
+      <thead>
+        <tr>
+          <th>Situation</th>
+          <th>Diplomatic Strategy</th>
+          <th>Model Phrase</th>
+          <th>Audio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>De-escalating a complaint</strong></td>
+          <td>Ouvir sem interromper, validar o sentimento e pedir desculpas</td>
+          <td>I sincerely apologise for the inconvenience. Let me take care of this for you right away.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I sincerely apologise for the inconvenience. Let me take care of this for you right away.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I sincerely apologise for the inconvenience. Let me take care of this for you right away.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Following up after resolution</strong></td>
+          <td>Garantir que o hóspede ficou satisfeito após o problema</td>
+          <td>I always follow up with the guest afterwards to make sure everything met their expectations.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I always follow up with the guest afterwards to make sure everything met their expectations.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I always follow up with the guest afterwards to make sure everything met their expectations.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+        <tr>
+          <td><strong>Salary &amp; Benefits alignment</strong></td>
+          <td>Responder sobre pretensão salarial com flexibilidade e foco no pacote</td>
+          <td>I am open to aligning a fair figure once I learn more about the role and the full benefits package.</td>
+          <td>
+            <button class="btn-tts" onclick="speakText('I am open to aligning a fair figure once I learn more about the role and the full benefits package.', 'en-US')">🇺🇸</button>
+            <button class="btn-tts" onclick="speakText('I am open to aligning a fair figure once I learn more about the role and the full benefits package.', 'en-GB')">🇬🇧</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 6. MODEL ANSWERS -->
+  <section class="card" id="examples">
+    <h2>📝 6. Model Interview Answers — Customized for Your CV</h2>
+
+    <div class="story-card">
+      <h3>1. Elevator Pitch — "Tell me about yourself" (45–60 seconds)</h3>
+      <div class="en-text">
+        "Good afternoon, Vanessa. Thank you very much for this opportunity. My name is Edson, and I am a <strong>bilingual customer-service professional</strong> with over four years of international experience in London, plus more than twenty years working as a translator, interpreter, and trainer. During my time in the UK, I worked extensively in reception, visitor guidance, and event support at busy cultural venues, airports, and conference centres. I was responsible for welcoming international tourists and executive guests, handling reservations, check-ins, and ensuring a <strong>seamless experience</strong> from start to finish. Besides being fluent in English, a native Portuguese speaker, and having intermediate Spanish, I also have <strong>full schedule flexibility</strong> and a background in IT that helps me solve practical guest issues quickly."
+      </div>
+      <div class="audio-btns">
+        <button class="btn-tts" onclick="speakText('Good afternoon, Vanessa. Thank you very much for this opportunity. My name is Edson, and I am a bilingual customer-service professional with over four years of international experience in London, plus more than twenty years working as a translator, interpreter, and trainer. During my time in the UK, I worked extensively in reception, visitor guidance, and event support at busy cultural venues, airports, and conference centres. I was responsible for welcoming international tourists and executive guests, handling reservations, check-ins, and ensuring a seamless experience from start to finish. Besides being fluent in English, a native Portuguese speaker, and having intermediate Spanish, I also have full schedule flexibility and a background in IT that helps me solve practical guest issues quickly.', 'en-US')">🇺🇸 Listen US</button>
+        <button class="btn-tts" onclick="speakText('Good afternoon, Vanessa. Thank you very much for this opportunity. My name is Edson, and I am a bilingual customer-service professional with over four years of international experience in London, plus more than twenty years working as a translator, interpreter, and trainer. During my time in the UK, I worked extensively in reception, visitor guidance, and event support at busy cultural venues, airports, and conference centres. I was responsible for welcoming international tourists and executive guests, handling reservations, check-ins, and ensuring a seamless experience from start to finish. Besides being fluent in English, a native Portuguese speaker, and having intermediate Spanish, I also have full schedule flexibility and a background in IT that helps me solve practical guest issues quickly.', 'en-GB')">🇬🇧 Listen UK</button>
+      </div>
+      <div class="pt-text">
+        <strong>Tradução:</strong> "Boa tarde, Vanessa. Muito obrigado por esta oportunidade. Meu nome é Edson e sou um profissional bilíngue de atendimento ao cliente com mais de quatro anos de experiência internacional em Londres, além de mais de vinte anos atuando como tradutor, intérprete e instrutor. Durante meu período no Reino Unido, trabalhei intensamente com recepção, orientação a visitantes e suporte a eventos em espaços culturais movimentados, aeroportos e centros de convenções. Eu era responsável por receber turistas internacionais e hóspedes executivos, gerenciar reservas, check-ins e garantir uma experiência impecável do início ao fim. Além de ser fluente em inglês, falante nativo de português e ter espanhol intermediário, tenho total flexibilidade de horários e formação em TI que me ajuda a resolver problemas práticos dos hóspedes rapidamente."
+      </div>
+    </div>
+
+    <div class="story-card">
+      <h3>2. STAR Story — Going Above &amp; Beyond in Events &amp; Catering</h3>
+      <div class="en-text">
+        "<strong>First</strong>, while supporting an international corporate conference in London, a keynote speaker arrived with last-minute audiovisual compatibility issues and specific dietary requirements for the luncheon. <strong>Meanwhile</strong>, international attendees were already arriving at the reception desk. <strong>Immediately</strong>, I used my IT background to fix the presentation equipment on the spot, translated the speaker's urgent requests for the catering and event staff, and welcomed the guests smoothly. <strong>In the end</strong>, the conference started right on schedule, and the organisers praised our calm, proactive teamwork."
+      </div>
+      <div class="audio-btns">
+        <button class="btn-tts" onclick="speakText('First, while supporting an international corporate conference in London, a keynote speaker arrived with last-minute audiovisual compatibility issues and specific dietary requirements for the luncheon. Meanwhile, international attendees were already arriving at the reception desk. Immediately, I used my IT background to fix the presentation equipment on the spot, translated the speaker's urgent requests for the catering and event staff, and welcomed the guests smoothly. In the end, the conference started right on schedule, and the organisers praised our calm, proactive teamwork.', 'en-US')">🇺🇸 Listen US</button>
+        <button class="btn-tts" onclick="speakText('First, while supporting an international corporate conference in London, a keynote speaker arrived with last-minute audiovisual compatibility issues and specific dietary requirements for the luncheon. Meanwhile, international attendees were already arriving at the reception desk. Immediately, I used my IT background to fix the presentation equipment on the spot, translated the speaker's urgent requests for the catering and event staff, and welcomed the guests smoothly. In the end, the conference started right on schedule, and the organisers praised our calm, proactive teamwork.', 'en-GB')">🇬🇧 Listen UK</button>
+      </div>
+      <div class="pt-text">
+        <strong>Análise STAR + Sequence Words:</strong> <strong>First</strong> (Situação e Tarefa) → <strong>Meanwhile</strong> (Ação simultânea na recepção) → <strong>Immediately</strong> (Ação técnica + tradução + catering) → <strong>In the end</strong> (Resultado positivo para o evento).
+      </div>
+    </div>
+
+    <div class="story-card">
+      <h3>3. Handling an Upset Guest — "How do you deal with complaints?"</h3>
+      <div class="en-text">
+        "<strong>First of all</strong>, I listen patiently without interrupting so the guest feels heard and respected. <strong>Then</strong>, I sincerely apologise for the inconvenience and take ownership of the problem. <strong>After that</strong>, I coordinate directly with the relevant department—whether housekeeping, front desk, or food and beverage—to find a fast solution. <strong>Finally</strong>, I follow up with the guest to ensure they are completely satisfied."
+      </div>
+      <div class="audio-btns">
+        <button class="btn-tts" onclick="speakText('First of all, I listen patiently without interrupting so the guest feels heard and respected. Then, I sincerely apologise for the inconvenience and take ownership of the problem. After that, I coordinate directly with the relevant department, whether housekeeping, front desk, or food and beverage, to find a fast solution. Finally, I follow up with the guest to ensure they are completely satisfied.', 'en-US')">🇺🇸 Listen US</button>
+        <button class="btn-tts" onclick="speakText('First of all, I listen patiently without interrupting so the guest feels heard and respected. Then, I sincerely apologise for the inconvenience and take ownership of the problem. After that, I coordinate directly with the relevant department, whether housekeeping, front desk, or food and beverage, to find a fast solution. Finally, I follow up with the guest to ensure they are completely satisfied.', 'en-GB')">🇬🇧 Listen UK</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. EXERCISES -->
+  <section class="card" id="exercises">
+    <h2>✏ 7. Exercises — Controlled Practice</h2>
+
+    <div class="ex-item">
+      <h3>Exercise 1 — Identify the Concierge Mindset</h3>
+      <p>"A great concierge doesn't just answer questions; they <strong>anticipate guest needs</strong> before the guest asks." — What does <em>anticipate guest needs</em> mean?</p>
+      <select class="ex-select" id="ex1">
+        <option value="">Choose an answer...</option>
+        <option value="a">Wait until the guest complains to act</option>
+        <option value="b">Predict and prepare what the guest will want in advance</option>
+        <option value="c">Only process room payments at check-out</option>
+      </select><br>
+      <button class="btn-primary" onclick="checkEx('ex1', 'b', 'fb1', 'Exato! Antecipar necessidades é o maior diferencial da hotelaria de alto padrão.')">Check answer</button>
+      <div class="feedback" id="fb1"></div>
+    </div>
+
+    <div class="ex-item">
+      <h3>Exercise 2 — Catering &amp; F&amp;B Vocabulary</h3>
+      <p>"I _______ closely with Food and Beverage teams to accommodate guests' dietary restrictions."</p>
+      <select class="ex-select" id="ex2">
+        <option value="">Choose the best verb...</option>
+        <option value="a">liaise</option>
+        <option value="b">interrupt</option>
+        <option value="c">delay</option>
+      </select><br>
+      <button class="btn-primary" onclick="checkEx('ex2', 'a', 'fb2', 'Correto! "Liaise with" significa manter comunicação estreita e coordenar ações entre equipes.')">Check answer</button>
+      <div class="feedback" id="fb2"></div>
+    </div>
+
+    <div class="ex-item">
+      <h3>Exercise 3 — Diplomatic De-escalation</h3>
+      <p>A guest is angry because their airport transfer is late. Which opening response is most professional?</p>
+      <select class="ex-select" id="ex3">
+        <option value="">Choose an answer...</option>
+        <option value="a">It's not my fault; the driver is stuck in traffic.</option>
+        <option value="b">I sincerely apologise for the delay. Let me contact the driver right now and arrange a solution.</option>
+        <option value="c">You should have booked an earlier transfer.</option>
+      </select><br>
+      <button class="btn-primary" onclick="checkEx('ex3', 'b', 'fb3', 'Perfeito! Assumir a responsabilidade (take ownership) e agir imediatamente acalma o hóspede.')">Check answer</button>
+      <div class="feedback" id="fb3"></div>
+    </div>
+
+    <div class="ex-item">
+      <h3>Exercise 4 — Relocation &amp; Flexibility</h3>
+      <p>"Having lived and worked in London, _______ to a new city like Florianópolis is very natural for me."</p>
+      <select class="ex-select" id="ex4">
+        <option value="">Choose an answer...</option>
+        <option value="a">adapting</option>
+        <option value="b">refusing</option>
+        <option value="c">hesitating</option>
+      </select><br>
+      <button class="btn-primary" onclick="checkEx('ex4', 'a', 'fb4', 'Muito bem! Após vírgula introduzindo sujeito gerúndio, "adapting" soa natural e fluido.')">Check answer</button>
+      <div class="feedback" id="fb4"></div>
+    </div>
+
+    <div class="ex-item">
+      <h3>Exercise 5 — Active Production (Translation to Interview English)</h3>
+      <p>Traduza para o inglês profissional de entrevista: <em>"Tenho total flexibilidade de horários, incluindo noites e fins de semana, e estou pronto para me mudar."</em></p>
+      <input type="text" class="ex-input" id="ex5" placeholder="Type your English sentence here...">
+      <br>
+      <button class="btn-primary" onclick="checkEx5()">Check answer</button>
+      <div class="feedback" id="fb5"></div>
+    </div>
+  </section>
+
+  <!-- 8. LISTENING PRACTICE -->
+  <section class="card" id="listening">
+    <h2>🎧 8. Listening Practice — Mock Resort Interview</h2>
+    <p style="color: var(--muted); margin-bottom: 12px;">Ouça o diálogo simulado entre a recrutadora <strong>Vanessa</strong> e o candidato <strong>Edson</strong>. Tente responder sem abrir o texto primeiro!</p>
+
+    <div class="listening-controls">
+      <button class="btn-primary" onclick="playListening()">🔊 Play Listening (US)</button>
+      <button class="btn-primary" onclick="playListeningUK()">🔊 Play Listening (UK)</button>
+      <button class="btn-secondary" onclick="stopSpeech()">⏹ Stop Audio</button>
+      <button class="btn-secondary" onclick="toggleTranscript()">📄 Show / Hide Transcript</button>
+    </div>
+
+    <div class="transcript-box" id="transcriptBox">
+      <p><strong>Vanessa (Recruiter):</strong> Good afternoon, Edson! Welcome to our online interview for the Assistant Concierge role at Costão do Santinho Resort. I saw on your CV that you lived in London. How does that experience prepare you for a luxury resort?</p>
+      <p style="margin-top: 8px;"><strong>Edson (Candidate):</strong> Good afternoon, Vanessa! Thank you for the opportunity. In London, I worked for over four years welcoming international tourists, managing check-ins, and supporting conferences and catering events. I am used to high-traffic environments and assisting VIP guests in English, Portuguese, and Spanish.</p>
+      <p style="margin-top: 8px;"><strong>Vanessa (Recruiter):</strong> That's great! We host many international conventions and families all year round. How do you handle an upset guest when something goes wrong, such as a delayed transfer or a catering mix-up?</p>
+      <p style="margin-top: 8px;"><strong>Edson (Candidate):</strong> First, I listen calmly without interrupting and apologise sincerely. Then, I liaise immediately with the front desk or Food and Beverage team to fix the issue on the spot. Finally, I always follow up with the guest to ensure they are happy.</p>
+      <p style="margin-top: 8px;"><strong>Vanessa (Recruiter):</strong> Excellent approach. And since you currently live in Curitiba, are you available to relocate to Florianópolis and work flexible shifts, including weekends?</p>
+      <p style="margin-top: 8px;"><strong>Edson (Candidate):</strong> Yes, completely. Having lived abroad, adapting to a new city is very easy for me, and I have full schedule flexibility, including evenings and weekends.</p>
+    </div>
+
+    <div class="listening-grid">
+      <div class="lq-card">
+        <strong>1. Which position is Edson interviewing for?</strong>
+        <select class="ex-select" id="lq1">
+          <option value="">Choose...</option>
+          <option value="a">IT Manager</option>
+          <option value="b">Assistant Concierge</option>
+          <option value="c">Executive Chef</option>
+        </select>
+      </div>
+      <div class="lq-card">
+        <strong>2. How long did Edson work in London?</strong>
+        <select class="ex-select" id="lq2">
+          <option value="">Choose...</option>
+          <option value="a">Over four years</option>
+          <option value="b">Six months</option>
+          <option value="c">Two years</option>
+        </select>
+      </div>
+      <div class="lq-card">
+        <strong>3. Which three languages does Edson mention?</strong>
+        <select class="ex-select" id="lq3">
+          <option value="">Choose...</option>
+          <option value="a">English, French, and German</option>
+          <option value="b">English, Portuguese, and Spanish</option>
+          <option value="c">Portuguese, Italian, and Spanish</option>
+        </select>
+      </div>
+      <div class="lq-card">
+        <strong>4. What is Edson's first step with an upset guest?</strong>
+        <select class="ex-select" id="lq4">
+          <option value="">Choose...</option>
+          <option value="a">Call security immediately</option>
+          <option value="b">Listen calmly without interrupting and apologise</option>
+          <option value="c">Offer a full refund right away</option>
+        </select>
+      </div>
+      <div class="lq-card">
+        <strong>5. Which teams does Edson liaise with to solve issues?</strong>
+        <select class="ex-select" id="lq5">
+          <option value="">Choose...</option>
+          <option value="a">Front desk or Food and Beverage team</option>
+          <option value="b">Accounting and marketing</option>
+          <option value="c">External travel agencies only</option>
+        </select>
+      </div>
+      <div class="lq-card">
+        <strong>6. Is Edson ready to relocate from Curitiba to Florianópolis?</strong>
+        <select class="ex-select" id="lq6">
+          <option value="">Choose...</option>
+          <option value="a">Only next year</option>
+          <option value="b">No, he prefers remote work</option>
+          <option value="c">Yes, completely, with full schedule flexibility</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="btn-primary" onclick="checkListening()">Check Listening</button>
+    <div class="feedback" id="fbListening"></div>
+  </section>
+
+  <!-- 9. INTERACTIVE QUIZ -->
+  <section class="card" id="quiz">
+    <h2>🎮 9. Interactive Quiz — Hospitality &amp; Concierge Interview</h2>
+    <p style="color: var(--muted); margin-bottom: 14px;">10 questões sobre vocabulário de hotelaria, catering, atendimento VIP e entrevista. <em>As questões são embaralhadas a cada tentativa.</em></p>
+
+    <div class="quiz-header">
+      <div>
+        <div style="font-size: 0.8rem; text-transform: uppercase; color: #94a3b8;">YOUR SCORE</div>
+        <div class="quiz-score" id="quizScore">0 / 10</div>
+      </div>
+      <div id="quizStatus" style="font-size: 0.9rem; color: #cbd5e1;">Complete o quiz para ver seu resultado.</div>
+      <button class="btn-primary" onclick="renderQuiz()">🔄 Restart Quiz</button>
+    </div>
+
+    <div id="quizContainer"></div>
+  </section>
+
+  <!-- 10. LESSON CHALLENGE -->
+  <section class="card" id="challenge">
+    <h2>🏁 10. Lesson Challenge — Fast Recall (30–45 seconds)</h2>
+    <p style="color: var(--muted); margin-bottom: 14px;">Sem consultar o conteúdo acima, complete as expressões-chave de entrevista:</p>
+
+    <div class="challenge-row">
+      <span><strong>1.</strong> I am a bilingual </span>
+      <input type="text" id="ch1" placeholder="customer-service">
+      <span> professional with experience in London.</span>
+    </div>
+    <div class="challenge-row">
+      <span><strong>2.</strong> Great concierge service means </span>
+      <input type="text" id="ch2" placeholder="anticipating">
+      <span> guest needs before they ask.</span>
+    </div>
+    <div class="challenge-row">
+      <span><strong>3.</strong> I always check guests' </span>
+      <input type="text" id="ch3" placeholder="dietary">
+      <span> restrictions when booking catering.</span>
+    </div>
+    <div class="challenge-row">
+      <span><strong>4.</strong> I </span>
+      <input type="text" id="ch4" placeholder="liaise">
+      <span> closely with Food and Beverage teams during events.</span>
+    </div>
+    <div class="challenge-row">
+      <span><strong>5.</strong> I have full schedule </span>
+      <input type="text" id="ch5" placeholder="flexibility">
+      <span>, including evenings and weekends.</span>
+    </div>
+    <div class="challenge-row">
+      <span><strong>6.</strong> I am ready to </span>
+      <input type="text" id="ch6" placeholder="relocate">
+      <span> to Florianópolis as soon as needed.</span>
+    </div>
+
+    <button class="btn-primary" style="margin-top: 10px;" onclick="checkChallenge()">Check Challenge</button>
+    <div class="feedback" id="fbChallenge"></div>
+  </section>
+
+  <footer>
+    <p>Inglês Profissional • Preparação para Entrevistas • Hotelaria, Resorts &amp; Eventos</p>
+    <p style="margin-top: 4px;">© English VClass • Edson D'Aguiar</p>
+  </footer>
+</div>
+
+<script>
+  // Text-to-Speech helper
+  function speakText(text, lang) {
+    if (!('speechSynthesis' in window)) {
+      alert('Seu navegador não suporta síntese de voz.');
+      return;
+    }
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = lang || 'en-US';
+    utter.rate = 0.95;
+    window.speechSynthesis.speak(utter);
+  }
+
+  function stopSpeech() {
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+    }
+  }
+
+  // Progress tracking
+  const completedTasks = new Set();
+  function markComplete(taskId) {
+    completedTasks.add(taskId);
+    const totalTasks = 8; // 5 exercises + listening + quiz + challenge
+    const pct = Math.min(100, Math.round((completedTasks.size / totalTasks) * 100));
+    document.getElementById('progressBar').style.width = pct + '%';
+    document.getElementById('progressText').textContent = pct + '% concluído';
+  }
+
+  // Exercises 1-4
+  function checkEx(selectId, correctVal, fbId, successMsg) {
+    const val = document.getElementById(selectId).value;
+    const fb = document.getElementById(fbId);
+    if (!val) {
+      fb.className = 'feedback err';
+      fb.textContent = 'Por favor, selecione uma opção primeiro.';
+      return;
+    }
+    if (val === correctVal) {
+      fb.className = 'feedback ok';
+      fb.textContent = '✅ ' + successMsg;
+      markComplete(selectId);
+    } else {
+      fb.className = 'feedback err';
+      fb.textContent = '❌ Tente novamente! Releia o contexto de hospitalidade acima.';
+    }
+  }
+
+  // Exercise 5
+  function checkEx5() {
+    const val = document.getElementById('ex5').value.trim().toLowerCase();
+    const fb = document.getElementById('fb5');
+    if (!val) {
+      fb.className = 'feedback err';
+      fb.textContent = 'Digite sua resposta em inglês antes de verificar.';
+      return;
+    }
+    const hasFlex = val.includes('flexib');
+    const hasReloc = val.includes('relocate') || val.includes('move');
+    const hasTime = val.includes('evening') || val.includes('night') || val.includes('weekend');
+    if (hasFlex && hasReloc && hasTime) {
+      fb.className = 'feedback ok';
+      fb.textContent = '✅ Excelente! Modelo sugerido: "I have full schedule flexibility, including evenings and weekends, and I am ready to relocate."';
+      markComplete('ex5');
+    } else {
+      fb.className = 'feedback err';
+      fb.textContent = '⚠️ Quase lá! Inclua as ideias-chave: "schedule flexibility", "evenings and weekends" e "ready to relocate".';
+    }
+  }
+
+  // Listening
+  const listeningScript = "Good afternoon, Edson! Welcome to our online interview for the Assistant Concierge role at Costão do Santinho Resort. I saw on your CV that you lived in London. How does that experience prepare you for a luxury resort? Good afternoon, Vanessa! Thank you for the opportunity. In London, I worked for over four years welcoming international tourists, managing check-ins, and supporting conferences and catering events. I am used to high-traffic environments and assisting VIP guests in English, Portuguese, and Spanish. That's great! We host many international conventions and families all year round. How do you handle an upset guest when something goes wrong, such as a delayed transfer or a catering mix-up? First, I listen calmly without interrupting and apologise sincerely. Then, I liaise immediately with the front desk or Food and Beverage team to fix the issue on the spot. Finally, I always follow up with the guest to ensure they are happy. Excellent approach. And since you currently live in Curitiba, are you available to relocate to Florianópolis and work flexible shifts, including weekends? Yes, completely. Having lived abroad, adapting to a new city is very easy for me, and I have full schedule flexibility, including evenings and weekends.";
+
+  function playListening() {
+    speakText(listeningScript, 'en-US');
+  }
+  function playListeningUK() {
+    speakText(listeningScript, 'en-GB');
+  }
+  function toggleTranscript() {
+    const box = document.getElementById('transcriptBox');
+    box.style.display = box.style.display === 'block' ? 'none' : 'block';
+  }
+
+  function checkListening() {
+    const answers = { lq1: 'b', lq2: 'a', lq3: 'b', lq4: 'b', lq5: 'a', lq6: 'c' };
+    let score = 0;
+    for (const [id, correct] of Object.entries(answers)) {
+      if (document.getElementById(id).value === correct) score++;
+    }
+    const fb = document.getElementById('fbListening');
+    if (score === 6) {
+      fb.className = 'feedback ok';
+      fb.textContent = '✅ 6 / 6! Compreensão auditiva impecável!';
+      markComplete('listening');
+    } else {
+      fb.className = 'feedback err';
+      fb.textContent = `Você acertou ${score} de 6. Ouça novamente ou confira o transcript para revisar!`;
+    }
+  }
+
+  // Interactive Quiz
+  const quizQuestions = [
+    {
+      q: "What does 'anticipating guest needs' mean in luxury hospitality?",
+      opts: [
+        "Waiting for the guest to complain before acting",
+        "Predicting and preparing what the guest needs before they ask",
+        "Only following a rigid script at the front desk"
+      ],
+      ans: 1
+    },
+    {
+      q: "Which phrase best describes coordinating closely with the kitchen and dining staff?",
+      opts: [
+        "Liaising with the Food and Beverage team",
+        "Avoiding the catering department",
+        "Cancelling banquet reservations"
+      ],
+      ans: 0
+    },
+    {
+      q: "When a guest has a food allergy or vegan preference, what should a concierge check?",
+      opts: [
+        "Housekeeping schedules",
+        "Dietary restrictions",
+        "Luggage tags"
+      ],
+      ans: 1
+    },
+    {
+      q: "In the STAR interview method, what does the 'R' stand for?",
+      opts: [
+        "Refusal",
+        "Result",
+        "Reception"
+      ],
+      ans: 1
+    },
+    {
+      q: "Which phrase politely de-escalates an angry guest?",
+      opts: [
+        "That is not my department.",
+        "I sincerely apologise for the inconvenience. Let me resolve this right away.",
+        "You arrived too late for check-in."
+      ],
+      ans: 1
+    },
+    {
+      q: "What does 'on the spot' mean in 'I fixed the AV equipment on the spot'?",
+      opts: [
+        "Immediately, right there at that moment",
+        "After a two-week delay",
+        "Only online from home"
+      ],
+      ans: 0
+    },
+    {
+      q: "How should you address moving from Curitiba to Florianópolis in the interview?",
+      opts: [
+        "Say you are unsure about moving",
+        "Highlight your international adaptability and confirm you are ready to relocate",
+        "Ask to work exclusively from Curitiba"
+      ],
+      ans: 1
+    },
+    {
+      q: "What is a 'seamless experience' for a resort guest?",
+      opts: [
+        "A stay full of unexpected delays",
+        "A smooth, effortless stay from arrival to departure",
+        "A stay without any staff interaction"
+      ],
+      ans: 1
+    },
+    {
+      q: "Which term refers to suggesting a special resort dinner or spa experience to enhance a guest's stay?",
+      opts: [
+        "Upselling / tailoring recommendations",
+        "Downsizing",
+        "Overbooking"
+      ],
+      ans: 0
+    },
+    {
+      q: "What should you do AFTER resolving a guest's complaint?",
+      opts: [
+        "Ignore the guest for the rest of their stay",
+        "Follow up with the guest to ensure complete satisfaction",
+        "Charge an extra fee"
+      ],
+      ans: 1
+    }
+  ];
+
+  let currentScore = 0;
+  let answeredCount = 0;
+
+  function renderQuiz() {
+    currentScore = 0;
+    answeredCount = 0;
+    document.getElementById('quizScore').textContent = '0 / 10';
+    document.getElementById('quizStatus').textContent = 'Complete o quiz para ver seu resultado.';
+
+    const shuffled = [...quizQuestions].sort(() => Math.random() - 0.5);
+    const container = document.getElementById('quizContainer');
+    container.innerHTML = '';
+
+    shuffled.forEach((item, idx) => {
+      const qDiv = document.createElement('div');
+      qDiv.className = 'quiz-q';
+      qDiv.innerHTML = `<strong>${idx + 1}. ${item.q}</strong>`;
+
+      const optsDiv = document.createElement('div');
+      optsDiv.className = 'quiz-options';
+
+      item.opts.forEach((optText, optIdx) => {
+        const btn = document.createElement('button');
+        btn.className = 'quiz-opt';
+        btn.textContent = optText;
+        btn.onclick = () => {
+          const allBtns = optsDiv.querySelectorAll('button');
+          allBtns.forEach(b => b.disabled = true);
+          answeredCount++;
+          if (optIdx === item.ans) {
+            btn.classList.add('correct');
+            currentScore++;
+          } else {
+            btn.classList.add('wrong');
+            allBtns[item.ans].classList.add('correct');
+          }
+          document.getElementById('quizScore').textContent = `${currentScore} / 10`;
+          if (answeredCount === 10) {
+            document.getElementById('quizStatus').textContent = currentScore >= 8
+              ? '🎉 Excelente! Você está pronto para a entrevista!'
+              : '👍 Bom treino! Revise os pontos marcados e tente novamente.';
+            markComplete('quiz');
+          }
+        };
+        optsDiv.appendChild(btn);
+      });
+
+      qDiv.appendChild(optsDiv);
+      container.appendChild(qDiv);
+    });
+  }
+
+  // Lesson Challenge
+  function checkChallenge() {
+    const expected = {
+      ch1: ['customer-service', 'customer service'],
+      ch2: ['anticipating'],
+      ch3: ['dietary'],
+      ch4: ['liaise'],
+      ch5: ['flexibility'],
+      ch6: ['relocate', 'move']
+    };
+    let ok = 0;
+    for (const [id, validList] of Object.entries(expected)) {
+      const val = document.getElementById(id).value.trim().toLowerCase();
+      if (validList.includes(val)) ok++;
+    }
+    const fb = document.getElementById('fbChallenge');
+    if (ok === 6) {
+      fb.className = 'feedback ok';
+      fb.textContent = '✅ 6 / 6! Você dominou o vocabulário essencial da entrevista!';
+      markComplete('challenge');
+    } else {
+      fb.className = 'feedback err';
+      fb.textContent = `Você acertou ${ok} de 6. Dica: revise customer-service, anticipating, dietary, liaise, flexibility e relocate.`;
+    }
+  }
+
+  renderQuiz();
+</script>
+</body>
+</html>
